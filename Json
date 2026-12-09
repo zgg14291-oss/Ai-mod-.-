@@ -1,0 +1,20 @@
+{
+    "geode": "v4.3.0",
+    "gd": {
+        "android": "2.2081",
+        "win": "2.2081"
+    },
+    "id": "custom.ai-builder",
+    "name": "AI Builder",
+    "version": "v1.0.0",
+    "developer": "You",
+    "description": "Generate block designs and structures using AI prompts.",
+    "settings": {
+        "api-key": {
+            "name": "Gemini API Key",
+            "description": "Paste your free Google AI Studio API key here.",
+            "type": "string",
+            "default": ""
+        }
+    }
+}
